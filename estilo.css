@@ -1,0 +1,15 @@
+:root{--creme:#F2EEE6;--azul:#35546C;--tinta:#1D3545;--laranja:#A8421B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--tinta);font:18px/1.6 Georgia,"Times New Roman",serif}
+header{background:var(--azul);color:#fff;text-align:center;padding:44px 20px 34px}
+header img{border-radius:50%;display:block;margin:0 auto 14px}
+header h1{margin:0;font-size:38px;line-height:1.15}
+header p{margin:8px 0 0}
+header.menor h1{font-size:32px}
+main{max-width:720px;margin:0 auto;padding:26px 20px 60px}
+h2{font-size:24px;margin:34px 0 8px;line-height:1.25}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}
+a{color:var(--laranja)}
+.ligacoes a{display:inline-block;margin:10px 22px 6px 0;font-weight:bold}
+section{border-top:1px solid #cfc7b8;margin-top:38px}
